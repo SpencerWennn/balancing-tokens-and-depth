@@ -1,0 +1,4 @@
+record_id,method,ndcg_at_10,recall_at_10,document_seconds,min_seconds,max_seconds,timing_protocol,evaluation_split,job_id,source_path,source_pointer,evidence_status
+R090,query36_document36,0.6401814856226236,0.7429419083165854,,,,document cache reused; no new document timing,historical test (355 stories; 10449 queries),11912370,outputs/matched-query32-4b/summary.json,results[0],recorded result
+R091,query36_document32,0.4642702595672654,0.6137429419083166,,,,document cache reused; no new document timing,historical test (355 stories; 10449 queries),11912370,outputs/matched-query32-4b/summary.json,results[1],recorded result
+R092,query32_document32,0.37548314020594714,0.5125849363575462,,,,document cache reused; no new document timing,historical test (355 stories; 10449 queries),11912370,outputs/matched-query32-4b/summary.json,results[2],recorded result

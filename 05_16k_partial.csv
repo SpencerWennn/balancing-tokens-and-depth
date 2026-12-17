@@ -1,0 +1,3 @@
+record_id,method,ndcg_at_10,recall_at_10,document_seconds,min_seconds,max_seconds,timing_protocol,evaluation_split,job_id,source_path,source_pointer,evidence_status
+R100,full_forward,0.6792827248573303,0.7776820659637451,1578.5957863889635,,,single pass; separate baseline allocation,historical test (355 stories; 10449 queries),12512369,outputs/hpc-progress-dec08/verified-progress.json,controls16k.full_forward,saved substage; overall completion unverified
+R101,faste40,0.6685060858726501,0.7681117653846741,990.2555747441947,,,single pass; separate baseline allocation,historical test (355 stories; 10449 queries),12518261,outputs/hpc-progress-dec08/verified-progress.json,controls16k.faste40,saved substage; overall completion unverified

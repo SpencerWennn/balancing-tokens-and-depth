@@ -1,0 +1,6 @@
+record_id,method,ndcg_at_10,recall_at_10,document_seconds,min_seconds,max_seconds,timing_protocol,evaluation_split,job_id,source_path,source_pointer,evidence_status
+R059,full_forward,0.6401814856226236,0.7429419083165854,644.7162525504827,,,single run,historical test (355 stories; 10449 queries),11736291,outputs/static-prefix-4b-8k/verified_metrics.json,results[0],COMPLETED 0:0
+R060,exit32,0.4642702595672654,0.6137429419083166,584.4329657424241,,,single run,historical test (355 stories; 10449 queries),11736291,outputs/static-prefix-4b-8k/verified_metrics.json,results[1],COMPLETED 0:0
+R061,static_prefix32_readout36,0.6412363425103922,0.741793473059623,591.5893602222204,,,single run,historical test (355 stories; 10449 queries),11736291,outputs/static-prefix-4b-8k/verified_metrics.json,results[2],COMPLETED 0:0
+R088,prefix32_access,0.6412363425103922,0.741793473059623,586.3496988974512,,,"single run; diagnostic, not speed claim",historical test (355 stories; 10449 queries),11965748,outputs/verify-block4b/block-results.json,results[0],COMPLETED 0:0
+R089,prefix32_blocked,0.457165401055119,0.6015886687721314,582.4023708440363,,,"single run; diagnostic, not speed claim",historical test (355 stories; 10449 queries),11965748,outputs/verify-block4b/block-results.json,results[1],COMPLETED 0:0
